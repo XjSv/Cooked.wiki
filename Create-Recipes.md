@@ -22,7 +22,7 @@ To continue adding more ingredients, you can either click the **Add Ingredient**
 ### ADD SECTION HEADINGS
 You can also add section headings to group your ingredients into separate sections. Just use the **Add Section Heading** button to create these.
 
-#### DRAG AND DROP
+### DRAG AND DROP
 If you need to move your ingredients or section headings around, simply click the grabber icon to the left of the row and drag it where you need it.
 
 ## DIRECTIONS
