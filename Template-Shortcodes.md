@@ -1,0 +1,1 @@
+There are several shortcodes that are used when creating your recipe templates. You can use a different template for each recipe, or create one you like and then save it as the default by clicking the Save as Default button above the editor window.
