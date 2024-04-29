@@ -1,0 +1,12 @@
+Elementor is such a great plugin for building out custom page and post templates, wouldn't it be great if you could use Elementor to create a beautiful and custom recipe template? Well, you can! Here's a guide on how to do just that.
+
+_**Note:** This guide assumes that you have both **Elementor** and **Elementor Pro** installed and know how to use it. More information on Elementor an Elementor Pro here: [https://elementor.com](https://web.archive.org/web/20230926145622/https://elementor.com/)_
+
+## STEP 1: Create an Elementor Template
+
+1. Head over to **Elementor > Templates**. Click **Add New** at the top.
+1. Choose "**Single**" as the type and then choose "**Recipe**" as the post type. give this template a name. "Recipe Template***
+" works well. Click **Create Template**.
+1. This will jump you into the Elementor Editor where you can build out your recipe template.
+1. Close the popup window that may appear here (click the x in the upper right).
+1. Keep in mind that you will need to use the **Cooked Recipe Template** shortcodes to build this template out: [Now you can just go to Elementor > Templates and make changes to your recipe template using the drag & drop builder. Easy right?](#)
