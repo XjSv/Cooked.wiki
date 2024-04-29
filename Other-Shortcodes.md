@@ -1,0 +1,1 @@
+There are other shortcodes available for use anywhere on your site. For example, you can use the "cooked-timer" shortcode within your recipe to add cooking timers to your directions. 
