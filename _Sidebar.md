@@ -32,11 +32,11 @@
 <ul>
   <li>Filters
     <ul>
-      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Nutrition</a></li>
-      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Measurements</a></li>
-      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Difficulty Levels</a></li>
-      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Print & Full-Screen Content</a></li>
-      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Recipe Settings</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Nutrition">Nutrition</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Measurements">Measurements</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Difficulty-Levels">Difficulty Levels</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Print-&-Full%E2%80%90Screen-Content">Print & Full-Screen Content</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Recipe-Settings">Recipe Settings</a></li>
     </ul>
   </li>
 </ul>
