@@ -30,21 +30,23 @@ An important shortcode, as this one will display your recipes in a beautifully f
 [cooked-browse]
 ```
 
-All of the following are configurable:
-**category** — Provide a default recipe category ID.
-**order** — Set the default order. Choose between "desc" and "asc". Set to "desc" by default.
-**orderby** — Set the default sort order. You can use "date" or "title". Set to "date" by default.
-**show** — Recipes to show per page.
-**search** — Show the search/filter box. Choose between "true" or "false". Set to "true" by default.
-**pagination** — Enable/disable pagination. Choose between "true" or "false". Set to "true" by default.
-**columns** — How many columns to use in the grid layout. Choose 1, 2, 3, 4, 5 or 6.
-**layout** — Which layout to use. Set to "grid" by default. More available with the Cooked Pro upgrade.
-**author** — Choose which author's recipes to display by adding the author's ID here.
-**compact** — Display the search fields in compact mode, great for skinny areas.
-**hide_browse** — Hide the Browse dropdown in the search area.
-**hide_sorting** — Hide the  Sorting dropdown in the search area.
+All of the following are configurable:  
+
+**category** — Provide a default recipe category ID.  
+**order** — Set the default order. Choose between "desc" and "asc". Set to "desc" by default.  
+**orderby** — Set the default sort order. You can use "date" or "title". Set to "date" by default.  
+**show** — Recipes to show per page.  
+**search** — Show the search/filter box. Choose between "true" or "false". Set to "true" by default.  
+**pagination** — Enable/disable pagination. Choose between "true" or "false". Set to "true" by default.  
+**columns** — How many columns to use in the grid layout. Choose 1, 2, 3, 4, 5 or 6.  
+**layout** — Which layout to use. Set to "grid" by default. More available with the Cooked Pro upgrade.  
+**author** — Choose which author's recipes to display by adding the author's ID here.  
+**compact** — Display the search fields in compact mode, great for skinny areas.  
+**hide_browse** — Hide the Browse dropdown in the search area.  
+**hide_sorting** — Hide the  Sorting dropdown in the search area.  
 
 **EXAMPLE 1**
+
 Show only the most recent 4 recipes:
 
 ```
@@ -52,6 +54,7 @@ Show only the most recent 4 recipes:
 ```
 
 **EXAMPLE 2**
+
 Show recipes, sorted oldest to newest.
 
 ```
@@ -59,6 +62,7 @@ Show recipes, sorted oldest to newest.
 ```
 
 **EXAMPLE 3**
+
 Show recipes in a single column in the category with an ID of "123":
 
 ```
@@ -66,6 +70,7 @@ Show recipes in a single column in the category with an ID of "123":
 ```
 
 **EXAMPLE 4**
+
 Hide the "Browse" and "Sorting" dropdowns in the search area:
 
 ```
@@ -80,11 +85,11 @@ If you need to display JUST the recipe search fields on your site, you can use t
 [cooked-search]
 ```
 
-All of the following are configurable:
+All of the following are configurable:  
 
-**compact** — Display the search fields in compact mode, great for skinny areas.
-**hide_browse** — Hide the Browse dropdown in the search area.
-**hide_sorting** — Hide the Sorting dropdown in the search area.
+**compact** — Display the search fields in compact mode, great for skinny areas.  
+**hide_browse** — Hide the Browse dropdown in the search area.  
+**hide_sorting** — Hide the Sorting dropdown in the search area.  
 
 **EXAMPLE**
 Show the search area in compact mode and hide the browse dropdown:
@@ -111,15 +116,16 @@ Display a simple list of recipes with a few configuration options:
 [cooked-recipe-list]
 ```
 
-All of the following are configurable:
+All of the following are configurable:  
 
-**show** — How many recipes to show (sorted newest to oldest).
-**recipes** — Specify which recipe IDs to display, separated by a comma.
-**width** — Set the width of the list. Defaults to 100%. Use "%" or "px" after the number.
-**hide_image** — Hide the recipe image.
-**hide_author** — Hide the recipe author.
+**show** — How many recipes to show (sorted newest to oldest).  
+**recipes** — Specify which recipe IDs to display, separated by a comma.  
+**width** — Set the width of the list. Defaults to 100%. Use "%" or "px" after the number.  
+**hide_image** — Hide the recipe image.  
+**hide_author** — Hide the recipe author.  
 
 **EXAMPLE 1**
+
 Show a "400px" wide recipe list, specifying which recipes to display:
 
 ```
@@ -127,6 +133,7 @@ Show a "400px" wide recipe list, specifying which recipes to display:
 ```
 
 **EXAMPLE 2**
+
 Show a recipe list with 10 recipes, sorted newest to oldest and with the image hidden:
 
 ```
@@ -141,17 +148,18 @@ Display a fancy recipe card with a few configuration options:
 [cooked-recipe-card]
 ```
 
-All of the following are configurable:
+All of the following are configurable:  
 
-**id** — Specify a recipe ID to display (required)
-**width** — Set the width of the card. Defaults to 100%. Use "%" or "px" after the number.
-**style** — Choose between
-**hide_author** — Hide the recipe author.
-**hide_image** — Hide the recipe image.
-**hide_excerpt** — Hide the recipe excerpt.
-**hide_title** — Hide the recipe title.
+**id** — Specify a recipe ID to display (required).  
+**width** — Set the width of the card. Defaults to 100%. Use "%" or "px" after the number.  
+**style** — Choose between  
+**hide_author** — Hide the recipe author.  
+**hide_image** — Hide the recipe image.  
+**hide_excerpt** — Hide the recipe excerpt.  
+**hide_title** — Hide the recipe title.  
 
 **EXAMPLE 1**
+
 Show a "300px" wide recipe card in the "modern" style:
 
 ```
@@ -159,6 +167,7 @@ Show a "300px" wide recipe card in the "modern" style:
 ```
 
 **EXAMPLE 2**
+
 Show a recipe card in the default style with the excerpt and author hidden:
 
 ```
