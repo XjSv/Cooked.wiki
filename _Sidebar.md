@@ -1,3 +1,5 @@
+![banner-772x250](https://github.com/XjSv/Cooked/assets/107681/8bb50fc0-076c-4d6a-bdfb-9162bafdb4ef)
+
 ## Users
 <ul>
   <li>Create Recipes
