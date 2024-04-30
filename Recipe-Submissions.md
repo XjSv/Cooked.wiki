@@ -5,7 +5,7 @@ To enable recipe submission, head over to the **Recipes > Settings > User Engage
 * **User Recipe Deletion:** This simply adds the ability for users to delete their own recipes. When this happens, the recipes are deleted completely (not just moved to trash), so keep this in mind when enabling.
 * **Included & Required Fields:** Choose which fields you would like to include and require on the recipe submission form. The title, ingredients, directions are always included & required.
 
-After choosing your settings, you can now view the [User Profile](file:///M:/Projects/waybackpack/docs/article/53-user-profiles) you created and you will see the new navigation item called "Add a Recipe". Click that to view the submission form.
+After choosing your settings, you can now view the [User Profile](https://github.com/XjSv/Cooked/wiki/User-Profiles) you created and you will see the new navigation item called "Add a Recipe". Click that to view the submission form.
 
 Alternatively, you can use this shortcode anywhere to display the submission form:
 
