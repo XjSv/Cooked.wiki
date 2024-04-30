@@ -8,9 +8,9 @@
   </li>
   <li>Shortcodes & Widgets
     <ul>
-      <li>Template Shortcodes</li>
-      <li>Other Shortcodes</li>
-      <li>Widgets</li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Template-Shortcodes">Template Shortcodes</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Other-Shortcodes">Other Shortcodes</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Widgets">Widgets</a></li>
     </ul>
   </li>
   <li>Settings
