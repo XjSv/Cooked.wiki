@@ -47,10 +47,10 @@
 
 ## PRO
 <ul>
-  <li><a href="https://github.com/XjSv/Cooked/wiki/Recipe-Settings">Installing Cooked Pro</a></li>
-  <li><a href="https://github.com/XjSv/Cooked/wiki/Recipe-Settings">Social Sharing</a></li>
-  <li><a href="https://github.com/XjSv/Cooked/wiki/Print-&-Full%E2%80%90Screen-Content">User Profiles</a></li>
-  <li><a href="https://github.com/XjSv/Cooked/wiki/Difficulty-Levels">Recipe Submissions</a></li>
-  <li><a href="https://github.com/XjSv/Cooked/wiki/Nutrition">Basil Theme / Cooked Pro License</a></li>
-  <li><a href="https://github.com/XjSv/Cooked/wiki/Measurements">Migrating from Cooked Classic</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Installing-Cooked-Pro">Installing Cooked Pro</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Social-Sharing">Social Sharing</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/User-Profiles">User Profiles</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Recipe-Submissions">Recipe Submissions</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Basil-Theme-Cooked-Pro-License">Basil Theme / Cooked Pro License</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Migrating-from-Cooked-Classic">Migrating from Cooked Classic</a></li>
 </ul>
