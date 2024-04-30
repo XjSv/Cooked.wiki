@@ -2,8 +2,8 @@
 <ul>
   <li>Create Recipes
     <ul>
-      <li>[Create Recipes](https://github.com/XjSv/Cooked/wiki/Create-Recipes)</li>
-      <li>Elementor Recipe Template</li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Create-Recipes">Create Recipes</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Elementor-Recipe-Template">Elementor Recipe Template</a></li>
     </ul>
   </li>
   <li>Shortcodes & Widgets
