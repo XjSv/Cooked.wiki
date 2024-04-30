@@ -6,22 +6,22 @@ There are several shortcodes that are used when creating your recipe templates. 
 
 This shortcode is used to display meta information about your recipe. This information is displayed in small blocks that float to the left or right. To add meta blocks using this shortcode you can use the "include", "exclude", "left", or "right" options and then provide a list of info you want to display:
 
-**include** — This will include the info blocks you give it, all aligned to the left.
-**exclude** — This will include all of the available info blocks, excluding the ones you give it, all aligned to the left.
-**left** — This will include the info blocks you give it, all aligned to the left.
-**right** — This will include the info blocks you give it, all aligned to the right.
+**include** — This will include the info blocks you give it, all aligned to the left.  
+**exclude** — This will include all of the available info blocks, excluding the ones you give it, all aligned to the left.  
+**left** — This will include the info blocks you give it, all aligned to the left.  
+**right** — This will include the info blocks you give it, all aligned to the right.  
 
 So what can you include?
 
-**author** — Display the recipe author's profile image and their name.
-**prep_time** — Display the prep time.
-**cook_time** — Display the cook time.
-**total_time** — Display the total time.
-**difficulty** — Display the difficulty level.
-**servings** — Display the servings switcher tool.
-**taxonomies** — Display the taxonomies (categories)
-**print** — Display the icon button to launch the print view.
-**fullscreen** — Display the icon button to launch full-screen mode.
+**author** — Display the recipe author's profile image and their name.  
+**prep_time** — Display the prep time.  
+**cook_time** — Display the cook time.  
+**total_time** — Display the total time.  
+**difficulty** — Display the difficulty level.  
+**servings** — Display the servings switcher tool.  
+**taxonomies** — Display the taxonomies (categories)  .
+**print** — Display the icon button to launch the print view.  
+**fullscreen** — Display the icon button to launch full-screen mode.  
 
 Put it all together now!
 
