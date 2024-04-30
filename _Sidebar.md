@@ -44,8 +44,6 @@
 </ul>
 
 
-![cropped-cooked_pro_logo-1](https://github.com/XjSv/Cooked/assets/107681/9200c782-2e96-417e-8f39-0dcd496c6fdf)
-
 ## PRO
 <ul>
   <li>Filters
