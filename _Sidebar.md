@@ -2,7 +2,7 @@
 <ul>
   <li>Create Recipes
     <ul>
-      <li>Create Recipes</li>
+      <li>[Create Recipes](https://github.com/XjSv/Cooked/wiki/Create-Recipes)</li>
       <li>Elementor Recipe Template</li>
     </ul>
   </li>
