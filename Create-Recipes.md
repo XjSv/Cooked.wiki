@@ -7,7 +7,7 @@ And give your new recipe a title:
 ![file-kTRfBGDOVR](https://github.com/XjSv/Cooked/assets/107681/83452c0e-60d9-4b7b-a0c2-3778509c512f)
 
 ## LAYOUT & CONTENT
-The first active tab you'll see here is the **Layout & Content** tab, with the default Cooked template already laid out for you. The recipe template uses shortcodes to display all of the recipe information. However, these are not all required and you can put any text/images above, below or between any of these shortcodes. This allows Cooked recipes to be extremely customizable on a per-recipe level. To keep things simple for now, let's leave the default template alone. If you want to learn more about what all of these shortcodes do, head over to the [Template Shortcodes](#) document. 
+The first active tab you'll see here is the **Layout & Content** tab, with the default Cooked template already laid out for you. The recipe template uses shortcodes to display all of the recipe information. However, these are not all required and you can put any text/images above, below or between any of these shortcodes. This allows Cooked recipes to be extremely customizable on a per-recipe level. To keep things simple for now, let's leave the default template alone. If you want to learn more about what all of these shortcodes do, head over to the [Template Shortcodes](https://github.com/XjSv/Cooked/wiki/Template-Shortcodes) document. 
 
 ![file-tjxNkfRVlm](https://github.com/XjSv/Cooked/assets/107681/7d3a221f-2b8e-4a96-ad5b-34a94134a73d)
 
