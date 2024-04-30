@@ -2,6 +2,7 @@
 
 ## Users
 <ul>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Installation">Installation</a></li>
   <li>Create Recipes
     <ul>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Create-Recipes">Create Recipes</a></li>
