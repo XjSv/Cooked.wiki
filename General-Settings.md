@@ -20,7 +20,7 @@ When using the **[cooked-browse]** shortcode, it will show all recipes by defaul
 ### Default Sort Order
 When using the **[cooked-browse]** shortcode, it will sort recipes newest to oldest by default. If you want to sort them differently by default, you can choose that here. Or if you want to set that via the shortcode, there's a way to do that as well.
 
-**### Advanced Settings**
+### Advanced Settings
 **Disable Public Recipes** — The only reason to disable public recipes is if you're going to be embedding them all into pages or posts using the **[cooked-recipe]** shortcode. Otherwise, I would leave this alone!
 
 **Disable Cooked <meta> Tags** — If you're using an SEO plugin that adds its own meta tags, you can probably disable this to avoid conflicts. I would recommend leaving it enabled unless you notice issues.
