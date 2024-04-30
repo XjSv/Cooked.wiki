@@ -28,7 +28,7 @@ However, if you have an ingredient that has a specific amount and measurement, i
 ![file-h8TVCp2NFl](https://github.com/XjSv/Cooked/assets/107681/8e0eaf2e-9a4a-41ba-8347-694818d6cd9c)
 
 ### MORE MEASUREMENTS
-If a measurement that you need does not exists, you can either leave the Measurement field blank and add this into the Item field, or if you're a developer, there is a filter that allows you to add more (or remove) measurements to this dropdown field. See the [Developer Docs](file:///M:/Projects/waybackpack/docs/collection/31-developers.html) for more information.
+If a measurement that you need does not exists, you can either leave the Measurement field blank and add this into the Item field, or if you're a developer, there is a filter that allows you to add more (or remove) measurements to this dropdown field. See the Developer Docs for more information.
 
 ### ADD MORE INGREDIENTS
 To continue adding more ingredients, you can either click the **Add Ingredient** button, or simply use the **TAB** key while editing in the last Item field, and it will automatically create a new ingredient row for you, ready for you to enter in the amount. Helpful, right?
@@ -84,4 +84,4 @@ To add a video to the beginning of your gallery, paste in a valid Youtube, Vimeo
 
 ## RECIPE SHORTCODES
 
-All of the available recipe template shortcodes are explained in more detail on the  [Template Shortcodes](#) document.
+All of the available recipe template shortcodes are explained in more detail on the [Template Shortcodes](https://github.com/XjSv/Cooked/wiki/Template-Shortcodes) document.
