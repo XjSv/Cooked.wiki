@@ -15,28 +15,28 @@
   </li>
   <li>Settings
     <ul>
-      <li>General Settings</li>
-      <li>Design Settings</li>
-      <li>Permalinks</li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/General-Settings">General Settings</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Design-Settings">Design Settings</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Permalinks">Permalinks</a></li>
     </ul>
   </li>
   <li>Translations
     <ul>
-      <li>Translations / Text Changes</li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Translations-Text-Changes">Translations / Text Changes</a></li>
     </ul>
   </li>
-  <li>FAQs</li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">FAQs</a></li>
 </ul>
 
 ## Developers
 <ul>
   <li>Filters
     <ul>
-      <li>Nutrition</li>
-      <li>Measurements</li>
-      <li>Difficulty Levels</li>
-      <li>Print & Full-Screen Content</li>
-      <li>Recipe Settings</li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Nutrition</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Measurements</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Difficulty Levels</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Print & Full-Screen Content</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">Recipe Settings</a></li>
     </ul>
   </li>
 </ul>
