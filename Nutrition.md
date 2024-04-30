@@ -4,30 +4,30 @@ Each nutritional item (Fat, Saturated Fat, etc.) has its own unique daily value 
 
 **All Available Filters:**
 
-    Total Fat
-    cooked_pdv_fat
-    Default: 65
-    Saturated Fat
-    cooked_pdv_satfat
-    Default: 65
-    Cholesterol
-    cooked_pdv_cholesterol
-    Default: 300
-    Sodium
-    cooked_pdv_sodium
-    Default: 2400
-    Potassium
-    cooked_pdv_potassium
-    Default: 3500
-    Total Carbohydrates
-    cooked_pdv_carbs
-    Default: 300
-    Fiber
-    cooked_pdv_fiber
-    Default: 25
-    Protein
-    cooked_pdv_protein
-    Default: 50
+- Total Fat  
+  **cooked_pdv_fat**  
+  Default: 65  
+- Saturated Fat  
+  **cooked_pdv_satfat**  
+  Default: 65  
+- Cholesterol  
+  **cooked_pdv_cholesterol**  
+  Default: 300  
+- Sodium  
+  **cooked_pdv_sodium**  
+  Default: 2400  
+- Potassium  
+  **cooked_pdv_potassium**  
+  Default: 3500  
+- Total Carbohydrates  
+  cooked_pdv_carbs  
+  Default: 300  
+- Fiber  
+  **cooked_pdv_fiber**  
+  Default: 25  
+- Protein  
+  **cooked_pdv_protein**  
+  Default: 50  
 
 **Example — Custom Plugin with Adjustments**
 [Download the Sample Plugin](https://cl.ly/rexr/cooked-nutrition-customizations.zip)
