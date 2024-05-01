@@ -1,6 +1,6 @@
 ![banner-772x250](https://github.com/XjSv/Cooked/assets/107681/8bb50fc0-076c-4d6a-bdfb-9162bafdb4ef)
 
-## Users
+## <span id="users">Users</span>
 <ul>
   <li><a href="https://github.com/XjSv/Cooked/wiki/Installation">Installation</a></li>
   <li>Create Recipes
@@ -31,7 +31,7 @@
   <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">FAQs</a></li>
 </ul>
 
-## Developers
+## <span id="developers">Developers</span>
 <ul>
   <li>Filters
     <ul>
@@ -45,7 +45,7 @@
 </ul>
 
 
-## PRO
+## <span id="pro">PRO</span>
 <ul>
   <li><a href="https://github.com/XjSv/Cooked/wiki/Installing-Cooked-Pro">Installing Cooked Pro</a></li>
   <li><a href="https://github.com/XjSv/Cooked/wiki/Social-Sharing">Social Sharing</a></li>
