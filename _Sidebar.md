@@ -33,6 +33,7 @@
 
 ## <span id="developers">Developers</span>
 <ul>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/REST-API">REST API</a></li>
   <li>Filters
     <ul>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Nutrition">Nutrition</a></li>
