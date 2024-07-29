@@ -35,6 +35,12 @@ Welcome to the Cooked wiki!
 
 ## <span id="developers">Developers</span>
 <ul>
+  <li>REST API
+    <ul>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Nutrition">Recipes</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Measurements">Categories</a></li>
+    </ul>
+  </li>
   <li>Filters
     <ul>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Nutrition">Nutrition</a></li>
