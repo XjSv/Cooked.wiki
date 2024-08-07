@@ -15,4 +15,4 @@ When viewing this page, you will see the currently logged in user's avatar, name
 
 **NOTE:** If you are viewing the profile of someone else (not your own), you will only see their "My Recipes" page. However, if you are logged in as an Administrator, you will also see the "Edit Profile (admin)" navigation item.
 
-There is one navigation item not mentioned above, which is the "Submit Recipe" form. You can enable this from the **Recipes > Settings > User Engagement** tab and read more about it here: 
+There is one navigation item not mentioned above, which is the "Submit Recipe" form. You can enable this from the **Recipes > Settings > User Engagement** tab and read more about it here: https://github.com/XjSv/Cooked/wiki/Recipe-Submissions
