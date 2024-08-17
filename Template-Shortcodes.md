@@ -98,3 +98,12 @@ This shortcode is used to display the excerpt, if one has been set.
 ```
 [cooked-excerpt]
 ```
+
+## [cooked-notes]
+
+This shortcode is used to display the notes. There is just one option, and that is to show the header or title. You can show the header by adding show_header="true" to the shortcode:
+
+```
+[cooked-notes]
+[cooked-notes show_header="true"]
+```
