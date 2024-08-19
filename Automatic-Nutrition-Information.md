@@ -1,0 +1,1 @@
+Automatic Nutrition Information provided by https://www.edamam.com/
