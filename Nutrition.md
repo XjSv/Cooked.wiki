@@ -30,7 +30,6 @@ Each nutritional item (Fat, Saturated Fat, etc.) has its own unique daily value 
   Default: 50  
 
 **Example — Custom Plugin with Adjustments**
-[Download the Sample Plugin](https://cl.ly/rexr/cooked-nutrition-customizations.zip)
 
 ```php
 <?php
