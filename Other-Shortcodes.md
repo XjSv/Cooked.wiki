@@ -44,6 +44,7 @@ All of the following are configurable:
 **compact** — Display the search fields in compact mode, great for skinny areas.  
 **hide_browse** — Hide the Browse dropdown in the search area.  
 **hide_sorting** — Hide the  Sorting dropdown in the search area.  
+**hide_excerpt** — Hide the recipe excerpt.
 
 **EXAMPLE 1**
 
