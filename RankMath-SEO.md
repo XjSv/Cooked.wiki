@@ -1,0 +1,7 @@
+
+cooked_recipe_category
+cooked_recipe_cuisine
+cooked_recipe_cooking_method
+cooked_recipe_diet
+cooked_recipe_tags
+cooked_recipe_filters
