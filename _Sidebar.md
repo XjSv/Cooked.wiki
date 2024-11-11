@@ -23,6 +23,13 @@
       <li><a href="https://github.com/XjSv/Cooked/wiki/Permalinks">Permalinks</a></li>
     </ul>
   </li>
+  <li>Plugin Support
+    <ul>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/RankMath-SEO">RankMath SEO</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Yoast-SEO">Yoast SEO</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Elementor">Elementor</a></li>
+    </ul>
+  </li>
   <li>Translations
     <ul>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Translations-Text-Changes">Translations / Text Changes</a></li>
