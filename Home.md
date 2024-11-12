@@ -18,6 +18,13 @@ Welcome to the Cooked wiki!
       <li><a href="https://github.com/XjSv/Cooked/wiki/Widgets">Widgets</a></li>
     </ul>
   </li>
+  <li>Plugin Support
+    <ul>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/RankMath-SEO">RankMath SEO</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Yoast-SEO">Yoast SEO</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Elementor">Elementor</a></li>
+    </ul>
+  </li>
   <li>Settings
     <ul>
       <li><a href="https://github.com/XjSv/Cooked/wiki/General-Settings">General Settings</a></li>
