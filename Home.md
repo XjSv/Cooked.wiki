@@ -37,6 +37,7 @@ Welcome to the Cooked wiki!
       <li><a href="https://github.com/XjSv/Cooked/wiki/Translations-Text-Changes">Translations / Text Changes</a></li>
     </ul>
   </li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Imports">Imports</a></li>
   <li><a href="https://github.com/XjSv/Cooked/wiki/FAQs">FAQs</a></li>
 </ul>
 
