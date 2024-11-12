@@ -4,12 +4,12 @@ The Cooked plugin now includes dedicated support for RankMath SEO, allowing for 
 
 The following custom Cooked variables are available in RankMath’s dropdown for the Browse Recipe page. These variables reflect the active filter settings, allowing for dynamic titles and descriptions:
 
-* cooked_recipe_category: Displays the category that is selected in the filter.
-* cooked_recipe_cuisine: Displays the cuisine type that is selected in the filter (e.g., Italian, Japanese).
-* cooked_recipe_cooking_method: Displays the cooking method that is selected in the filter (e.g., baking, frying).
-* cooked_recipe_diet: Displays the recipe restricted diets that is selected in the filter (e.g., vegan, vegetarian).
-* cooked_recipe_tags: Displays the recipe tag that is selected in the filter.
-* cooked_recipe_filters: Displays any recipe filter that is selected.
+* `cooked_recipe_category` - Displays the category that is selected in the filter.
+* `cooked_recipe_cuisine` - Displays the cuisine type that is selected in the filter (e.g., Italian, Japanese).
+* `cooked_recipe_cooking_method` - Displays the cooking method that is selected in the filter (e.g., baking, frying).
+* `cooked_recipe_diet` - Displays the recipe restricted diets that is selected in the filter (e.g., vegan, vegetarian).
+* `cooked_recipe_tags` - Displays the recipe tag that is selected in the filter.
+* `cooked_recipe_filters` - Displays any recipe filter that is selected.
 
 ### How to Implement
 
