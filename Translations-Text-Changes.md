@@ -4,11 +4,13 @@ Cooked and Cooked Pro comes with a language file that needs to be translated in 
 
 ## Full Language Translating
 
+Official Documentation: https://localise.biz/wordpress/plugin/custom-translations
+
 1. Once you have Loco Translate installed, head over to the main Loco Translate screen by going to Loco Translate > [Plugins] or [Themes] (depending on what you're translating).
 1. Find the theme/plugin in the list and click it, then click the [+ New Language] link above the list.
 1. If you see a "Template Missing" message, simply click "Skip Template".
 1. Choose the language for this translation from the dropdown.
-1. IMPORTANT: Make sure you choose the third radio button (System) in the next section. (languages/plugins or languages/themes) before clicking Start Translating. If you do not, then your translation file will be gone if/when you update the theme or plugin.
+1. **IMPORTANT**: Make sure you choose the first radio button (Custom) in the next section. (languages/plugins or languages/themes) before clicking Start Translating. If you do not, then your translation file will be gone if/when you update the theme or plugin.
 1. Now, on the next page, you can simply go through and add/edit your translations by clicking on each string and adding the translation in the bottom box.
 1. When you're done, simply click "Save".
 1. Be sure that WordPress is set to use the same language you've translated from Settings > General (look for the language dropdown at the bottom).
