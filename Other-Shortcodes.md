@@ -153,7 +153,7 @@ All of the following are configurable:
 
 **id** — Specify a recipe ID to display (required).  
 **width** — Set the width of the card. Defaults to 100%. Use "%" or "px" after the number.  
-**style** — Choose between  
+**style** — Choose between "modern" or "modern-centered".
 **hide_author** — Hide the recipe author.  
 **hide_image** — Hide the recipe image.  
 **hide_excerpt** — Hide the recipe excerpt.  
