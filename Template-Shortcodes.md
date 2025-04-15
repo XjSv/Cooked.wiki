@@ -107,3 +107,11 @@ This shortcode is used to display the notes. There is just one option, and that 
 [cooked-notes]
 [cooked-notes show_header="true"]
 ```
+
+## [cooked-next-previous]
+
+This shortcode is used to display the Next and Previous Recipe navigation.
+
+```
+[cooked-next-previous]
+```
