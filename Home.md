@@ -52,7 +52,7 @@ Welcome to the Cooked wiki!
       <li><a href="https://github.com/XjSv/Cooked/wiki/Print-&-Full%E2%80%90Screen-Content">Print & Full-Screen Content</a></li>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Recipe-Settings">Recipe Settings</a></li>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Author-Name">Author Name</a></li>
-      <li><a href="https://github.com/XjSv/Cooked/wiki/Related-Recipes">Related-Recipes</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Related-Recipes">Related Recipes</a></li>
     </ul>
   </li>
 </ul>
