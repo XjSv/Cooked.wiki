@@ -61,6 +61,8 @@
   <li><a href="https://github.com/XjSv/Cooked/wiki/Installing-Cooked-Pro">Installing Cooked Pro</a></li>
   <li><a href="https://github.com/XjSv/Cooked/wiki/Social-Sharing">Social Sharing</a></li>
   <li><a href="https://github.com/XjSv/Cooked/wiki/User-Profiles">User Profiles</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Shopping-List">Shopping List</a></li>
+  <li><a href="https://github.com/XjSv/Cooked/wiki/Meal-Planner">Meal Planner</a></li>
   <li><a href="https://github.com/XjSv/Cooked/wiki/Recipe-Submissions">Recipe Submissions</a></li>
   <li><a href="https://github.com/XjSv/Cooked/wiki/Basil-Theme-Cooked-Pro-License">Basil Theme / Cooked Pro License</a></li>
   <li><a href="https://github.com/XjSv/Cooked/wiki/Migrating-from-Cooked-Classic">Migrating from Cooked Classic</a></li>
