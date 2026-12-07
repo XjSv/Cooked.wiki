@@ -10,6 +10,8 @@ When viewing this page, you will see the currently logged in user's avatar, name
 
 * **My Recipes:** A list of your recipes.
 * **My Favorites:** A list of the recipes that you have "favorited" by clicking the heart icon.
+* **Shopping List:** Your shopping list, when it's turned on. See [Shopping List](https://github.com/XjSv/Cooked/wiki/Shopping-List).
+* **Meal Planner:** Your meal planner, when it's turned on. See [Meal Planner](https://github.com/XjSv/Cooked/wiki/Meal-Planner).
 * **Edit Profile:** Displays a form for you to edit your profile settings.
 * **Log Out:** Sign you out and returns you to the sign in screen.
 
