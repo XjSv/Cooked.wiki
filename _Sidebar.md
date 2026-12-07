@@ -51,6 +51,7 @@
       <li><a href="https://github.com/XjSv/Cooked/wiki/Recipe-Settings">Recipe Settings</a></li>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Author-Name">Author Name</a></li>
       <li><a href="https://github.com/XjSv/Cooked/wiki/Related-Recipes">Related Recipes</a></li>
+      <li><a href="https://github.com/XjSv/Cooked/wiki/Shopping-List-&-Meal-Planner-Filters">Shopping List & Meal Planner Filters (Pro)</a></li>
     </ul>
   </li>
 </ul>
