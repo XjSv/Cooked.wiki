@@ -1,13 +1,7 @@
-There are several shortcodes that are used when creating your recipe templates. You can use a different template for each recipe, or create one you like and then save it as the default by clicking the **Save as Default** button above the editor window.
-
-***
-
-## [cooked-info]
-
 This shortcode is used to display meta information about your recipe. This information is displayed in small blocks that float to the left or right. To add meta blocks using this shortcode you can use the "include", "exclude", "left", or "right" options and then provide a list of info you want to display:
 
 **include** — This will include the info blocks you give it, all aligned to the left.  
-**exclude** — This will include all of the available info blocks, excluding the ones you give it, all aligned to the left.  
+**exclude** — This will include the default info blocks (see below), excluding the ones you give it, all aligned to the left.  
 **left** — This will include the info blocks you give it, all aligned to the left.  
 **right** — This will include the info blocks you give it, all aligned to the right.  
 
@@ -16,14 +10,22 @@ So what can you include?
 **author** — Display the recipe author's profile image and their name.  
 **prep_time** — Display the prep time.  
 **cook_time** — Display the cook time.  
-**total_time** — Display the total time.  
+**total_time** — Display the total time. If the recipe has no total time but has both a prep time and a cook time, they are added together.  
 **difficulty** — Display the difficulty level.  
-**servings** — Display the servings switcher tool.  
-**taxonomies** — Display the taxonomies (categories)  .
+**servings** — Display the servings switcher tool. When the measurement system switcher is turned on, it's shown here too.  
+**taxonomies** — Display the recipe's categories. With Cooked Pro, this also shows the cuisine, cooking method, diet and tags you've enabled.  
+**allergens** — Display icons for the allergens selected on the recipe. Nothing is shown when no allergens are selected.  
 **print** — Display the icon button to launch the print view.  
 **fullscreen** — Display the icon button to launch full-screen mode.  
+**rating** — Display the recipe's rating as stars or thumbs up/down, depending on the **Rating Type** setting. Logged-in users can rate recipes that aren't their own. Guests can rate when **Enable Guest Ratings** is on. _(Cooked Pro)_  
+**favorite** — Display the favorite heart and how many times the recipe has been favorited. Logged-out visitors see a heart that links to your profile page, when one is set. _(Cooked Pro)_  
+**ingredients** — Display the number of ingredients in the recipe. _(Cooked Pro)_  
+**nutrition** — Display a chart of the recipe's fat, carbs and protein. Nothing is shown when none of these are entered. _(Cooked Pro)_  
+**comments** — Display the number of approved comments. _(Cooked Pro)_  
 **add_to_shopping_list** — Display the icon button to add the recipe to the shopping list. _(Cooked Pro)_  
 **add_to_meal_plan** — Display the icon button to add the recipe to the meal planner. _(Cooked Pro)_  
+
+**NOTE:** Author, difficulty, servings, prep time, cook time, total time, taxonomies, rating and favorite also need to be checked under **Global Recipe Toggles** in **Recipes > Settings > General**. If one is unchecked, its block shows nothing anywhere on your site. The rating settings are in **Recipes > Settings > User Engagement**.
 
 Put it all together now!
 
@@ -39,11 +41,18 @@ Or if you want to display the servings switcher on the left, cook times on the r
 [cooked-info left="servings" right="prep_time,cook_time,total_time"]
 ```
 
-Or to just display everything:
+Or, with Cooked Pro, to display the rating, favorite heart, shopping list and meal planner buttons on the right:
+
+```
+[cooked-info left="author,print,fullscreen" right="rating,favorite,add_to_shopping_list,add_to_meal_plan"]
+```
+
+Or to display the default info blocks (author, servings, prep time, cook time, total time, taxonomies and allergens):
 
 ```
 [cooked-info]
 ```
+
 
 ## [cooked-ingredients]
 
