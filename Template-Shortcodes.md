@@ -22,6 +22,8 @@ So what can you include?
 **taxonomies** — Display the taxonomies (categories)  .
 **print** — Display the icon button to launch the print view.  
 **fullscreen** — Display the icon button to launch full-screen mode.  
+**add_to_shopping_list** — Display the icon button to add the recipe to the shopping list. _(Cooked Pro)_  
+**add_to_meal_plan** — Display the icon button to add the recipe to the meal planner. _(Cooked Pro)_  
 
 Put it all together now!
 
